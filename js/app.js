@@ -169,6 +169,13 @@ const EXERCISE_META = {
         zh: { title: "现在时 – 规则动词", description: "用正确的现在时动词形式补全课文（-ar、-er、-ir 动词）。" }
     },
 
+    "es-irreg": {
+        de: { title: "Unregelmäßige Verben (Präsens)", description: "Vervollständige den Text mit der richtigen Präsensform des unregelmäßigen Verbs." },
+        en: { title: "Irregular Verbs (Present)", description: "Complete the text with the correct present-tense form of the irregular verb." },
+        es: { title: "Verbos irregulares (presente)", description: "Completa el texto con la forma correcta del verbo irregular en presente." },
+        zh: { title: "不规则动词（现在时）", description: "用不规则动词正确的现在时形式补全课文。" }
+    },
+
     "es-picture": {
         de: { title: "Bild beschreiben (Spanisch)", description: "Schau dir das Bild an und vervollständige die Sätze dazu." },
         en: { title: "Describe the Picture (Spanish)", description: "Look at the picture and complete the sentences about it." },
@@ -198,10 +205,10 @@ const EXERCISE_META = {
     },
 
     "es-serestar": {
-        de: { title: "Ser vs. Estar", description: "Vervollständige den Text mit der richtigen Form von ser oder estar." },
-        en: { title: "Ser vs. Estar", description: "Complete the text with the correct form of ser or estar." },
-        es: { title: "Ser vs. Estar", description: "Completa el texto con la forma correcta de ser o estar." },
-        zh: { title: "Ser 还是 Estar？", description: "用 ser 或 estar 的正确形式补全课文。" }
+        de: { title: "Ser vs. Estar vs. Hay", description: "Vervollständige den Text mit der richtigen Form von ser, estar oder hay." },
+        en: { title: "Ser vs. Estar vs. Hay", description: "Complete the text with the correct form of ser, estar or hay." },
+        es: { title: "Ser vs. Estar vs. Hay", description: "Completa el texto con la forma correcta de ser, estar o hay." },
+        zh: { title: "Ser、Estar 还是 Hay？", description: "用 ser、estar 或 hay 的正确形式补全课文。" }
     },
 
     fr: {
@@ -231,6 +238,7 @@ const Data = {
     "en-simplepast": englishSimplePast,
     es: spanishExercise,
     "es-presente": spanishPresenteRegular,
+    "es-irreg": spanishIrregulares,
     "es-picture": spanishPictureExercise,
     "es-ii": spanishIndefinidoImperfecto,
     "es-subj": spanishIndicativoSubjuntivo,
