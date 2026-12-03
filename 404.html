@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seite nicht gefunden – VocabBoss</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://vocabboss.com/luecken">
+<meta http-equiv="refresh" content="0; url=https://vocabboss.com/luecken">
+<script>
+// 03.12.2026: gaptexts.mistudia.com → vocabboss.com/luecken (gleiche Übungen, eigene Links je Übung).
+// Menüsprache aus dem Browser; ?language=<übung> oder #<übung> (alte IDs wie "de-wechsel") → /luecken/<übung>
+(function(){
+  var ok = ["de","en","es","zh","fr","ru","ar","ja","pt","it"];
+  var l = (navigator.language || "de").slice(0, 2).toLowerCase(); if(ok.indexOf(l) < 0) l = "en";
+  var q = new URLSearchParams(location.search), ex = (q.get("language") || q.get("ex") || location.hash.slice(1) || "").replace(/[^a-z0-9-]/gi, "");
+  location.replace("https://vocabboss.com/luecken" + (ex ? "/" + ex : "") + "?lang=" + l);
+})();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px 16px;color:#0B1E3F">
+<p>Die Lückentexte sind umgezogen: <a href="https://vocabboss.com/luecken">vocabboss.com/luecken</a></p>
+<p>The gap texts have moved: <a href="https://vocabboss.com/luecken?lang=en">vocabboss.com/luecken</a></p>
+<p>Los textos con huecos se han mudado: <a href="https://vocabboss.com/luecken?lang=es">vocabboss.com/luecken</a></p>
+</body>
+</html>
